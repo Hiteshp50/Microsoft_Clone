@@ -1,0 +1,122 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .display-section {
+            display: flex;
+            margin-top: 20px;
+            background-image: url('assets/index.png');
+            background-repeat: no-repeat;
+            background-position: center;
+            height: 400px;
+            position: relative;
+            align-items: center;
+        }
+        .display-section img {
+            width: 100%;
+            object-fit: contain;
+        }
+        .display-info {
+            display: flex;
+            flex-wrap: wrap;
+            position: absolute;
+            width: 350px;
+            left: 5%;
+            gap: 20px;
+        }
+        .team-work {
+            display: flex;
+            margin-top: 20px;
+            height: 530px;
+            position: relative;
+            align-items: center;
+        }
+        .team-work img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .team-work-info {
+            background-color: white;
+            position: absolute;
+            display: flex;
+            width: 400px;
+            height: 400px;
+            left: 8%;
+            padding: 30px 40px;
+            gap: 20px;
+            flex-direction: column;
+            font-size: 1.08rem;
+
+        }
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div id="header"></div>
+    </header>
+
+    <section>
+        <div class="display-section">
+            <div class="display-info">
+                <h1>Achieve the extraordinary</h1>
+                <p>Microsoft 365 delivers cloud storage, security, and Microsoft Copilot in your favorite apps—all in one plan.</p>
+                <button>Shop Microsoft 365</button>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <div class="team-work">
+            <img src="assets/team_work.png" alt="">
+            <div class="team-work-info">
+                <h1>Teamwork and tech power Tommorrow Academies</h1>
+                <p>By transforming its technology footprint with Microsoft tools, the Greater Austin YMCA met a critical need for child care in the community.</p>
+                <div>
+                    <button>Read the story</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="links">
+    </div>
+
+    <footer>
+        <div id="footer"></div>
+    </footer>
+</body>
+
+<script>
+    fetch("../component/header/header.html")
+    .then(res => res.text())
+    .then(data =>{
+        document.getElementById("header").innerHTML =data;
+    })
+    fetch("../component/footer/footer.html")
+    .then(res => res.text())
+    .then(data =>{
+        document.getElementById("footer").innerHTML =data;
+    })
+</script>
+</html>
