@@ -1,0 +1,266 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .display-section {
+            height: 60vh;
+            background: linear-gradient(to right,#6a00f4, #0078d4,#007a7c);
+            color: white;
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+
+        }
+        .display-section h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .subtext {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        .sign-in-btn {
+            border: 1px solid white;
+            background: transparent;
+            color : white;
+            padding: 8px 16px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+        .sign-in-btn:hover {
+            background-color: rgba(255,255,255,0.2);
+        }
+        .search-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 30px;
+            max-width: 600px;
+            width: 100%;
+            background-color: white;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .search-container input {
+            flex: 1;
+            padding: 15px;
+            font-size: 1rem;
+            border: none;
+            outline: none;
+
+        }
+        .search-container button {
+            background-color: white;
+            color: #0078d4;
+            border: none;
+            padding: 0 20px;
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: background-color 0.3s ease;
+        }
+        .search-container button:hover {
+            background-color: #f1f1f1;
+        }
+
+        .trending-section {
+            margin: 20px 0;
+            justify-content: center;
+            align-items: center;
+        }
+        .trending-section h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .trending-topics {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 30px 50px;
+            gap: 60px;
+        }
+        .topic{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            flex-direction: column;
+        }
+        .item {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+        }
+        .item a {
+            color: #0078d4;
+            text-decoration: none;
+            font-size: 1.04rem;
+        }
+        .explore-section {
+            margin-top: 20px ;
+            padding: 50px 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            width: 100%;
+            justify-content: center;
+            background-color: #f3f3f3;
+        }
+        
+        .explore {
+            display: flex;
+            grid-template-columns: repeat(auto-fit, minmax(200px,1fr 1fr));
+            gap: 20px;
+        }
+        .explore-items {
+            display: flex;
+            gap: 15px;
+            flex-direction: column;
+        }
+        .explore-items a {
+            color: #0078d4;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div id="header"></div>
+    </header>
+
+    <section>
+        <div class="display-section">
+            <h1>Welcome to Microsoft Support</h1>
+            <div class="subtext">
+                Please sign in so we may serve you better.
+                <button class="sign-in-btn">Sign in</button>
+            </div>
+
+            <div class="search-container">
+                <input type="text" placeholder="How can we help you?">
+                <button><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+
+        </div>
+    </section>
+    
+    <main>
+
+        <div class="trending-section">
+            <h1>Trending topics</h1>
+            <div class="trending-topics">
+                <div class="topic">
+                    <h3>Microsoft 365</h3>
+                    <div class="item">
+                        <a href="">Install Microsoft 365</a>
+                        <a href="">Sign in to Microdoft 365</a>
+                        <a href="">Manage Payment and billing</a>
+                    </div>
+            
+                </div>
+                <div class="topic">
+                    <h3>Microsoft account & storage</h3>
+                    <div class="item">
+                        <a href="">How to sign in your Microsoft account</a>
+                        <a href="">Change your Microsoft account password</a>
+                        <a href="">How does Microsoft storage work?</a>
+                    </div>
+                
+                </div>
+
+                <div class="topic">
+                    <h3>Activation</h3>
+                    <div class="item">
+                        <a href="">Activate office</a>
+                        <a href="">Activate window</a>
+                        <a href="">Find your windows product key</a>
+                    </div>
+                
+                </div>
+                <div class="topic">
+                    <h3>Windows & devices</h3>
+                    <div class="item">
+                        <a href="">Windows 11 requirements</a>
+                        <a href="">Windows 10 end of support</a>
+                        <a href="">Find your hardware warrenty</a>
+                    </div>
+                
+                </div>
+            </div>
+            
+        </div>
+
+
+        <div class="explore-section">
+            <h1>Explore</h1>
+            <div class="explore">
+                 
+                <div class="expore-items">
+                    <img height="150px" src="../assets/explore1.png" alt="">
+                   
+                </div>
+
+                 <div class="explore-items">
+                        <h3>Enhance your personal productivity with AI</h3>
+                        <p>Copilot in Microsoft 365 now helps you do more with the apps you use every day.</p>
+
+                        <div>
+                            <a href="">FIND MORE ABOUT YOUR NEW AI-POWERED PRODUCTIVITY SUITE</a>
+                        </div>
+                </div>
+
+                <div class="expore-items">
+                    <img height="150px" src="../assets/explore2.png" alt="">
+                
+                </div>
+
+                <div class="explore-items">
+                    <h3>Microsoft 365 Training Center</h3>
+                    <p>Get productive quickly with these Microsoft 365 videos, tutorials, and resources.</p>
+
+                    <div>
+                        <a href="">BROWSE TRAINING OPTION</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+           
+        
+    </main>
+
+
+    <footer>
+        <div id="footer"></div>
+    </footer> 
+        
+    
+    
+</body>
+
+<script>
+    fetch("../component/header/header.html")
+    .then(res => res.text())
+    .then(data =>{
+        document.getElementById("header").innerHTML = data;
+    })
+
+    fetch("../component/footer/footer.html")
+        .then(res => res.text())
+        .then(data =>{
+            document.getElementById("footer").innerHTML = data;
+        })
+</script>
+</html>

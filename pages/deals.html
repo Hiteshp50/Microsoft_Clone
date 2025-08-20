@@ -1,0 +1,243 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deals</title>
+
+    <style>
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+         }
+        .display-head {
+            margin-top: 10px;
+            display: flex;
+            padding: 10px 50px;
+            background-color: greenyellow;
+            justify-content: center;
+            align-items: center;
+
+         }
+         .display-section {
+            display: flex;
+            flex-wrap: wrap;
+            background-image: url('../assets/display_deals.png');
+            background-repeat: no-repeat;
+            background-size: contain;
+            background-position: right;
+            height: 430px;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            margin-top: 10px;
+            background-color: gainsboro;
+         }
+        
+        
+         .display-info {
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: column;
+            position: absolute;
+            padding: 20px;
+            gap: 15px;
+            left: 10px;
+            justify-content: center;
+            align-items: center;
+         }
+         .display-info button {
+            padding: 10px 20px;
+            background-color: #0078D4;
+            border: none;
+            border-radius: 6px;
+            color: #fff;
+            cursor: pointer;
+         }
+            .display-info button:hover {
+                background-color: #005A9E;  
+            }
+
+         .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+            gap: 10px;
+            margin-top: 20px;
+         }
+         .product {
+            display: flex;
+            gap: 10px;
+            flex-direction: column;
+            box-shadow: 0px 0px 10px rgba(0, 0, 250, 0.6);
+            transition: transform 0.3s ease;
+         }
+         .product:hover {
+            transform: scale(1.05);
+            background-color: #f0f0f0;
+            cursor: pointer;
+         }
+         .product img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            overflow: hidden;
+         }
+         .product span {
+            font-weight: bold;
+            margin: 10px 20px;
+            font-size: 1.2em;
+            padding: 3px;
+            background-color: yellowgreen;
+         }
+         .product h1 {
+            font-size: 1.1rem;
+         }
+         .product .info {
+            display: flex;
+            padding: 10px;
+            gap: 10px;
+            flex-direction: column;
+            object-fit: cover;
+         }
+         .product button {
+            padding: 10px 20px;
+            background-color: #0078D4;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+         }
+         .product:hover button  {
+            background-color: #005A9E;
+         }
+         .product:hover button:active  {
+            background-color: #005A9E;
+         }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div id="header"></div>
+    </header>
+
+    <section>
+        <div class="display-head">
+                <p>If You don't love it return it, with 60 day free returns.</p>
+        </div>
+
+        <div class="display-section">
+            <div class="display-info">
+                <h1>Microsoft Store Deals</h1>
+                <p>Find the right Surface Deals for your business</p>
+                <div>
+                    <button>Start Shop</button>
+                </div>
+            </div>
+
+            <div class="display-image">
+
+            </div>
+            
+        </div>
+    </section>
+
+    <main>
+        <div class="products">
+
+            <div class="product">
+                <img src="../assets/Surface_Pro_15inch.png" alt="">
+                <div class="info">
+                    <span>Save up to $500.00</span>
+                    <h1>Surface Laptop, Copilot+ PC, 15-inch</h1>
+                    <p>Power through projects with built-in AI and an expansive 15-inch display.</p>
+                    <div>
+                        <button>Buy</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="../assets/surface_Laptop-13.8inch.png" alt="">
+                <div class="info">
+                    <span>Save up to $400.00</span>
+                    <h1>Surface Laptop, Copilot+ PC, 14-inch</h1>
+                    <p>Power through projects with built-in AI and an expansive 14-inch display.</p>
+                    <div>
+                        <button>Buy</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="../assets/Surface_Pro.png" alt="">
+                <div class="info">
+                    <span>Save up to $100.00</span>
+                    <h1>Surface Pro, Copilot+ PC, 12-inch</h1>
+                    <p>Go from class to extracurriculars with the lightest, most flexible 2-in-1 Copilot+ PC.</p>
+                    <div>
+                        <button>Buy</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product">
+                <img src="../assets/Surface_Pro_13inch.png" alt="">
+                <div class="info">
+                    <span>Save up to $300.00</span>
+                    <h1>Surface Pro, Copilot+ PC, 13-inch</h1>
+                    <p>Hit the books with a fast, flexible 2-in-1 built for advanced AI possibilities.</p>
+                    <div>
+                        <button>Buy</button>
+                    </div>
+
+                </div>
+            </div>
+            <div class="product">
+                <img src="../assets/xbox_console.png" alt="">
+                <div class="info">
+                    <span>Save up to $200.00</span>
+                    <h1>Xbox Series X Console</h1>
+                    <p>Experience the next generation of gaming with the Xbox Series X console, delivering stunning
+                        graphics, lightning-fast load times, and a vast library of games.</p>
+                    <div>
+                        <button>Buy</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- <div class="product">
+                <img src="assets/Xbox_wireless_controller.png" alt="">
+                <div class="info">
+                    <span>Save</span>
+                    <h1>Xbox Wireless Controller</h1>
+                    <p>Experience the modernized design of the Xbox Wireless Controller, featuring textured grip and
+                        refined geometry for enhanced comfort during gameplay.</p>
+                    <div>
+                        <button>Buy</button>
+                    </div>
+                </div>
+            </div> -->
+
+        </div>
+    </main>
+    
+    <footer>
+        <div id="footer"></div>
+    </footer>
+</body>
+<script>
+    fetch("../component/footer/footer.html")
+    .then(res => res.text())
+    .then(data =>{
+        document.getElementById("footer").innerHTML = data;
+    });
+
+    fetch("../component/header/header.html")
+    .then(res => res.text())
+    .then(data =>{
+        document.getElementById("header").innerHTML = data;
+    });
+</script>
+</html>
